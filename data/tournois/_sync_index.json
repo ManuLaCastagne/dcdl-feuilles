@@ -1381,6 +1381,86 @@
       "type": "no_txt",
       "title": "Coupe de Belgique 2026 :  Et de deux pour Frédéric !",
       "year": 2026
+    },
+    "https://clubdcdl.over-blog.com/2026/11/durtol-decathlon-2026.html": {
+      "type": "tournament",
+      "title": "Durtol-Décathlon 2026 : Manu déchiffre",
+      "year": 2026,
+      "file": "data/tournois/2026/durtol-decathlon.txt",
+      "txt_links": [
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261116/ob_5f858f_durtol-2026-decathlon-duplicate.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261116/ob_bdde96_durtol-2026-decathlon-demi.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261116/ob_f1f156_durtol-2026-decathlon-finale.txt"
+      ]
+    },
+    "https://clubdcdl.over-blog.com/2026/11/durtol-telethon-2026.html": {
+      "type": "tournament",
+      "title": "Durtol-Téléthon 2026 : Manu dépote",
+      "year": 2026,
+      "file": "data/tournois/2026/durtol-telethon.txt",
+      "txt_links": [
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261116/ob_b73e02_01-duplicate.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261116/ob_346590_02-huitiemes.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261116/ob_738003_03-quarts.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261116/ob_ba5b1b_04-demies.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261116/ob_61a90e_05-finales.txt"
+      ]
+    },
+    "https://clubdcdl.over-blog.com/2026/11/les-herbiers-2026.html": {
+      "type": "tournament",
+      "title": "Les Herbiers 2026 :  Pierre complète sa collection.",
+      "year": 2026,
+      "file": "data/tournois/2026/les-herbiers.txt",
+      "txt_links": [
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261122/ob_60dde0_duplicate.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261122/ob_453894_match-n-1.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261122/ob_6c9823_match-n-2.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261122/ob_f27fd5_match-n-3.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261122/ob_d7292a_match-n-4.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261122/ob_b7b768_match-n-5.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261122/ob_398652_match-n-6.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261122/ob_d22b3d_match-n-7.txt"
+      ]
+    },
+    "https://clubdcdl.over-blog.com/2026/11/masters-belgique-2026.html": {
+      "type": "tournament",
+      "title": "Masters Belgique 2026 : Christophe a dû batailler jusqu'au bout.",
+      "year": 2026,
+      "file": "data/tournois/2026/masters-belgique.txt",
+      "txt_links": [
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_bc9c09_match-n-1.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_d7256b_match-n-2.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_96387f_match-n-3.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_8e7cee_match-n-4.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_cf1b74_match-n-5.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_636cc7_match-n-6.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_add0b3_match-n-7.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_e3ed11_match-n-8.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_866793_match-n-9.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_608ea3_match-n-10.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_b9fd72_match-n-11.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_984b3a_match-n-12.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_e115df_match-n-13.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_5492b7_match-n-14.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261123/ob_a9b371_match-n-15.txt"
+      ]
+    },
+    "https://clubdcdl.over-blog.com/2026/11/montegnee-2026-la-victoire-pour-philippe-o-le-sm-pour-ahmed-et-philippe-m.html": {
+      "type": "tournament",
+      "title": "Montégnée 2026 : La victoire pour Philippe O, le SM pour Ahmed et Philippe M.",
+      "year": 2026,
+      "file": "data/tournois/2026/montegnee-2026-la-victoire-pour-philippe-o-le-sm-pour-ahmed-et-philippe-m.txt",
+      "txt_links": [
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261121/ob_9e8b04_duplicate.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261121/ob_632ab3_match-n-1.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261121/ob_eafad9_match-n-2.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261121/ob_4d7e77_match-n-3.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261121/ob_52b2d6_match-n-4.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261121/ob_c83b2c_match-n-5.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261121/ob_a43a01_match-n-6.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261121/ob_ab7f25_match-n-7.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261121/ob_16ca08_finale.txt"
+      ]
     }
   }
 }

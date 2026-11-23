@@ -1,0 +1,125 @@
+1) 2 10 50 5 4 4   669
+2) R E C E H A S E R O
+3) E N U C A N O B E B
+4) 100 3 5 7 2 75   212
+5) N P O R E P I G I B
+6) I I S U L U Z E N A
+7) 1 8 9 6 1 10   697
+8) R Y S I C O L O M I
+9) E Q E G A B E D E N
+10) 4 10 8 2 1 7   986
+11) I T I N O C E F E R
+12) N O B A T O Z U C O
+13) 7 9 5 2 50 10   970
+14) S A M O P O S U C E
+15) E S A P E K I V E N
+16) 2 4 8 100 3 7   357
+17) F T I C A T E N A X
+18) U E L I N E S O S A
+19) 50 8 7 25 8 10   921
+20) R O Q I C U R E S I
+21) A M E H A R U T I N
+22) 4 8 1 6 4 9   644
+23) S I R I S E S A B E
+24) E P A L A G E S E N
+25) 4 10 50 10 2 75   659
+26) A S E T A R I N O M
+27) R U S U P E H O R I
+28) 4 75 8 7 10 4   106
+29) C E R O M A G E S I
+30) A S O R E L I D A T
+
+
+
+1) 4 50 1 5 4 2   849
+2) S U S A M A Z I C A
+3) E T E R E V I N I G
+4) 9 75 3 9 6 8   295
+5) O C A R E N Y T A N
+6) B I R A B E J U T E
+7) 10 1 1 8 100 10   801
+8) E A L E S E T O K A
+9) T T E H E T A B O R
+10) 10 1 2 9 3 9   486
+11) K A T O G E T E P O
+12) I C E R U H U R E R
+
+
+1) 6 3 9 4 75 3   320
+2) S E T A D E I R I C
+3) E B O M A R U M U T
+4) 10 4 1 6 75 9   800
+5) T U R A S E R E S A
+6) U R E R A F O M I N
+7) 25 50 7 8 4 10   732
+8) M N O L Y R I W I B
+9) E E S I M E L O S E
+10) 5 9 100 3 8 10   502
+11) C I S U R E L O N E
+12) E R E Q E C U V E L
+
+1) 8 7 6 5 8 4   970 
+2) C A R E N O S E R I
+3) I S O T A S O D I L
+4) 9 50 6 3 10 9   797
+5) T H A C E S E R I R
+6) A T I N A M E S E N
+7) 1 50 10 5 1 7   278
+8) I Y K E Z O J A S O
+9) R A H E W A S E G A
+10) 10 7 9 25 7 3   337
+11) B A G E S O M O L Y
+12) E S E G Y M O T E N
+
+1) 2 1 9 5 4 100   370
+2) C A S E S U T A T I
+3) A S E N E L I R I R
+4) 9 2 10 50 8 1   650
+5) F N I R O G O T I R
+6) A U L E R U D I M I
+7) 1 75 50 25 8 7   936
+8) L U C A T E N I Q U
+9) A R E K E L U R A S
+10) 3 75 7 9 1 50   130
+11) N A M E C I L I N Y
+12) I P A X A S A D O M
+
+1) 100 10 6 75 8 4   119
+2) C U T O S O P E G I
+3) E L E K E M U R E R
+4) 10 1 7 5 5 8   168
+5) N T I K E Q A S O R
+6) A E M I R I T O T Y
+7) 10 3 100 75 1 7   772
+8) M O R E H O T U S E
+9) I N O B A C E R A P
+10) 100 9 10 4 2 3   259
+11) K A T E G I R E B I
+12) E R A N U R A S U R
+
+1) 7 25 2 9 2 4   340
+2) P E D E S U D A D E
+3) I D E M E T E T I L
+4) 25 8 3 8 50 9   406
+5) C M A T A R A N E W
+6) I O L O T A Q E G A
+7) 7 75 1 25 4 2   819
+8) T O L A J E M I C A
+9) E S O T A S E T E S
+10) 4 6 1 75 7 8   709
+11) R E L U S O L I T E
+12) E N O D U F A S E R
+
+
+1) 5 2 3 9 2 100   304
+2) R E L A B O M I L O
+3) E R I S I C E M E L
+4) 6 2 1 1 10 9   361
+5) G I R E S I N E H E
+6) A R E W U R E N I T
+7) 1 6 10 100 4 9   320
+8) R G E R O S A B I S
+9) E I T E Q E S A T A
+10) 7 7 3 5 100 1   820
+11) D A C E T U T E C I
+12) O N E M E R E L E P
