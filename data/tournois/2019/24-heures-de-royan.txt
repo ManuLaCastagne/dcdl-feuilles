@@ -1,0 +1,510 @@
+1) 8 9 75 2 4 5 971
+2) N D I S U N U C A K
+3) E N E B E T E R A F
+4) 3 8 2 3 9 10 164
+5) S A P I M E S I M E
+6) T L A K I S U H I R
+7) 3 5 10 100 5 3 694
+8) O O M I S E M I S E
+9) R I S E C E H O N E
+10) 1 5 4 4 25 8 111
+11) G I P E H I N E C E
+12) T T O W O D E S O N
+13) 50 5 5 1 75 10 618
+14) F E R A Q A L A T I
+15) S A R E H A N O S I
+16) 1 75 2 6 9 4 254
+17) O I R A T U S O L E
+18) G A C A M I R A Z F
+19) 25 1 2 50 5 3 851
+20) C E F I N E M O D E
+21) N U L E G O T E C A
+22) 6 5 1 7 9 9 648
+23) N O T T I S Y S E S
+24) J O L A S O P O S E
+25) 25 6 6 5 10 10 188
+26) R E N E O L A A T E
+27) R I S A M E S U T O
+28) 4 3 9 50 100 8 857
+29) M O B E S A V I N I
+30) V E B A R E L O W Y
+
+1) 4 9 25 3 10 7 856
+2) M E S E C A X E R E
+3) S E C U V U S A Z E
+4) 4 8 5 75 2 6 786
+5) C R E G E M U D E N
+6) L E R E T E R U M I
+7) 7 10 6 2 25 3 533
+8) Q E K E S E N O R S
+9) D E N A R I N O R E
+10) 100 3 8 5 3 2 217
+11) L E B E J O T E T I
+12) T N I F O D A L I N
+13) 3 6 9 4 5 50 227
+14) F I F I S E N O N I
+15) S I T E R A R O C C
+16) 9 10 8 7 1 6 838
+17) R A S E F E B A R U
+18) B U S I R Y T E R I
+19) 7 5 8 4 5 3 163
+20) S O P U S A S I C N
+21) A I N O S E D U N I
+22) 25 5 8 7 2 10 380
+23) L T A T U T E P O D
+24) P E R E T I L E N I
+25) 10 1 4 8 2 25 971
+26) N E L E R E G A N U
+27) N O P U D O S O N A
+28) 3 10 100 7 1 50 220
+29) H R A T A M O R A C
+30) K A M E G O S U S U
+
+1) 4 7 1 8 100 5 876
+2) T I S E B I Z O M I
+3) R I T O R E W E S E
+4) 5 2 4 5 6 100 625
+5) G S O S E M U J I R
+6) H A N U R I R O N I
+7) 10 5 4 9 5 8 421
+8) V E S I T I T E H E
+9) C R E M O N O T A J
+10) 2 4 8 9 1 75 904
+11) F I S O M I J O F K
+12) E I B E S A S E M A
+13) 7 10 5 1 3 7 710
+14) C I C A T A N A M E
+15) L R A Z I P E R I F
+16) 1 7 10 100 25 9 565
+17) T O S A R A L O S E
+18) H I E R E I T A T A
+19) 4 2 10 50 7 5 884
+20) M F E R O R E N O R
+21) C A S U G O T O P U
+22) 100 4 9 1 2 3 461
+23) N E R E S O G U R O
+24) V P I T E D I L A R
+25) 5 4 9 9 2 50 101
+26) S E D A R A L E B U
+27) M N I Q E M O S E P
+28) 1 8 100 6 8 3 215
+29) G O G A S T E S N I
+30) H I S Y N E N E S O
+
+1) 50 5 3 10 10 5 818
+2) S U D I S U Z I S E
+3) G G E T U P E L I P
+4) 1 9 50 3 8 25 880
+5) R A C A S Y M O R I
+6) B N I N E T U N E B
+7) 3 25 6 9 7 7 772
+8) T A N O L E R E M B
+9) O N A E S I F E L I
+10) 2 75 6 4 3 9 755
+11) C I C O F U R I R R
+12) N O L I L E S E T O
+13) 7 75 5 5 50 25 610
+14) S A V A S O D I S E
+15) C T I D E S E B I N
+
+1) 75 10 7 9 2 5 464
+2) F Y M A B A V U N N
+3) A R U H E C E F E B
+4) 2 10 50 9 7 4 116
+5) U E J U I M E R A R
+6) S U R A S U B I P E
+7) 10 9 50 100 25 8 841
+8) M I N O S E T E T I
+9) G I S O D A S U C E
+10) 9 50 4 3 100 4 210
+11) T U R A C E C I F E
+12) R I C E T U S U S I
+13) 7 6 1 8 5 3 516
+14) S E T O W A V I S O
+15) W K E M E S I H E L
+16) 9 10 8 7 5 5 951
+17) T O N A N E R E T U
+18) R E T I R I S A C U
+19) 9 5 8 10 3 7 989
+20) R A C O M O N E L E
+21) S O D O L E T I M Y
+22) 8 5 7 2 25 4 266
+23) X A F A V E P E T I
+24) S H Q A C I P E E R
+25) 3 10 8 6 75 2 519
+26) D E M A H U T I D E
+27) S I R O S E C E R E
+28) 7 100 9 8 6 2 276
+29) N E T O L A K I R I
+30) T O L I F E T O T U
+
+1) 1 3 1 7 8 8 607
+2) D E R O T U T E B A
+3) S L A S O R U C E V
+4) 4 2 9 1 8 3 411
+5) N E J E N U R O N E
+6) R I R E N E L E S U
+7) 8 10 8 7 4 6 440
+8) B E R E S I B O N A
+9) T O S A W I R O T N
+10) 8 1 4 7 6 4 343
+11) T C E H I T I N I R
+12) R O D I M E D E L O
+13) 3 75 4 2 8 50 887
+14) T A C I S O R O D R
+15) R E F A S I N A S I
+
+1) 10 6 7 1 75 50 546
+2) D A S O R A C O S Y
+3) D O M O D I V I L N
+4) 6 5 10 4 4 5 668
+5) S E R O R O T U R E
+6) C I X A T A V A S I
+7) 6 10 4 2 25 9 947
+8) F I N I T E L E S E
+9) C S U L U T U R E F
+10) 9 1 100 8 5 50 399
+11) C I R E Q A N A R A
+12) R T E C U T A R O H
+13) 10 4 5 9 1 9 485
+14) N A I S O U T E T E
+15) M I R O C A N I N E
+
+1) 4 8 9 7 25 100 504
+2) S O L I T U S O R O
+3) A N A P E F E R O C
+4) 7 2 7 25 9 8 609
+5) L U R A F U R O N Y
+6) B V O T U T E C E S
+7) 2 5 6 3 8 4 533
+8) D A F U S E M O B O
+9) S A R E B A N E G A
+10) 7 9 8 3 1 100 646
+11) T E S A C I C O T A
+12) L E R A L E S U R I
+Match 2
+1) 7 1 5 2 8 4 584
+2) F E N U K E T E S I
+3) N T I N U G E L A P
+4) 4 9 1 50 5 9 771
+5) K A T A B A S E M O
+6) S A J I M A P I C A
+7) 3 1 100 75 10 6 302
+8) R E L E N U C A S I
+9) B Y S I D E V O R A
+10) 50 25 10 2 9 3 609
+11) D A N E B A D E Q E
+12) C I G E V E S U G E
+
+Tirages du match 3
+1) 25 4 6 8 8 10 872
+2) R I R E T I L I L U
+3) L S I T A C I C E C
+4) 50 2 3 7 8 10 785
+5) E I R E P A C U L A
+6) R E V O X E N E R U
+7) 2 9 6 4 75 100 187
+8) C E R O M E R E P E
+9) S E V E R O B E N U
+10) 8 7 1 4 2 10 510
+11) N O R U S E P E C E
+12) N N E D U N A F E F
+
+Tirage du Matches 4 (TOP 97)
+1) 100 3 75 4 9 7 478
+2) R I S I S A M I X E
+3) Q I B I N O L I N R
+4) 5 75 8 6 5 2 984
+5) V A L A T O L O K E
+6) M O C A R E N U T E
+7) 9 50 2 3 5 6 723
+8) T E N A R I C A S C
+9) Q I T O H A R E M O
+10) 7 1 9 6 1 4 601
+11) F I F Y J I R E W T
+12) L E T E M I L Y R U
+
+Tirages match 5 (TOP 105)
+1) 3 10 100 2 8 10 319
+2) R O E R E T E J E S
+3) R U N O S U N A F E
+4) 1 3 5 9 7 75 595
+5) S N O S E N E N U S
+6) L V I S E H A N O X
+7) 6 50 7 5 9 3 521
+8) T U S U R E N E R E
+9) R A F E S O N E K U
+10) 2 9 4 50 7 25 670
+11) R A S I S U S O B E
+12) L A T U G I R O H A
+
+Tirages Match 6 (TOP 98)
+1) 5 4 6 1 1 9 559
+2) T E R A C U J A T E
+3) S A D A H E N E R O
+4) 5 25 9 50 2 7 574
+5) P E D Y V E M A W E
+6) R O T O N I R I H A
+7) 9 9 8 2 5 10 250
+8) N A S A M E T U N A
+9) S E T O S E S O C O
+10) 4 50 3 6 4 1 648
+11) C A L A F E S E S A
+12) L O N O L A M U M C
+
+Tirages Matchs 7
+1) 1 1 9 2 25 7 834
+2) L E L E N A S A S I
+3) K A B U S A M U V E
+4) 50 6 1 4 25 7 912
+5) T U C I C A S I R O
+6) X E M E S U S O F U
+7) 7 5 100 4 8 9 837
+8) R O T I F E F A V N
+9) B O N O G E R A P A
+10) 8 2 1 10 3 7 608
+11) G I R A D E M O N A
+12) R A S E P E L E S A
+
+Tirages Match 8 (TOP 103)
+1) 1 8 25 3 8 7 885
+2) M I K A A R A R O T
+3) F A T O V A X U N O
+4) 25 2 8 4 10 5 561
+5) Q A S A T E T I S E
+6) M O R E G E M E L I
+7) 100 9 4 7 5 10 814
+8) B I G E T O B I L E
+9) N E T I M O R A N O
+10) 6 2 4 8 2 100 896
+11) F O R E L A T O C E
+12) M A T E N I L U S A
+
+Tirages du match 9
+1) 3 8 9 3 7 25 175
+2) C E B O D E C U T E
+3) U D U N E R A S O Q
+4) 4 3 1 1 6 5 691
+5) T E R I S O L I M A
+6) T G I N A S I S I R
+7) 8 1 3 7 9 7 725
+8) O L J I N O R E H N
+9) J I M E R U T A V A
+10) 25 100 7 8 2 3 170
+11) N E S I T U N U D O
+12) D A L E L A L U S I
+
+Tirages du match 10
+1) 7 8 2 8 7 4 924
+2) N O T E T O C Y L A
+3) Q E S I N O D E N O
+4) 10 25 5 9 50 9 872
+5) P E S A S E S A W I
+6) R A S E G E L E M I
+7) 2 9 10 10 8 5 922
+8) S U S E G N O N L E
+9) M A S A R I J I R O
+10) 4 8 3 50 2 4 855
+11) C I R U R E C E T E
+12) N I R E H U R O P I
+
+Tirages du match 11
+1) 1 50 5 9 9 8 165
+2) K I N O D I R U S E
+3) C T I R E N E C E F
+4) 50 1 8 8 2 4 433
+5) M I S E G E T E H I
+6) N E T A M A T O C U
+7) 10 100 1 25 4 7 939
+8) S O R O S Y R O R A
+9) Z E L E R I R A P E
+10) 8 8 3 1 4 25 891
+11) R I C A S E S S A H
+12) N A S B I W E L E R
+
+Tirages du match 12
+1) 5 1 2 4 10 1 766
+2) B A T I L I L U G E
+3) A N O D E S U G E E
+4) 4 1 1 7 7 10 525
+5) T N E P O S E L U F
+6) E R E M E T O P U R
+7) 10 50 8 7 100 7 800
+8) O S E C I P O L E N
+9) E Q E S A B E R A A
+10) 9 6 2 1 50 7 813
+11) I R A T E P E R E R
+12) I S A T E M I S A H
+
+
+Tirages du match 13
+1) 10 3 2 9 1 2 493
+2) O T I T O S O R A N
+3) O L A U N A L A J E
+4) 3 8 6 10 2 25 791
+5) N A S E C D U R U R
+6) L E L E R E L A S O
+7) 25 9 10 10 9 5 283
+8) S U G E R A S O D E
+9) A R A T A Z E T Y D
+10) 4 10 3 9 8 5 309
+11) A B I Q F U F E M A
+12) B A S I T A F U C A
+
+Tirages du match 14
+1) 2 5 3 1 8 8 520
+2) E S A M A C I F O W
+3) S A P E T A N E S E
+4) 1 3 7 4 25 6 742
+5) E S A M U R Y K I R
+6) S I L O Q E T E G A
+7) 3 5 2 3 10 2 351
+8) O G O T E N U T A S
+9) C O S A T I S I T Y
+10) 4 3 1 7 3 6 745
+11) S I T E E C E T A C
+12) U N E J E R O L E S
+
+
+Tirage du match 15
+1) 2 3 75 4 10 2 914
+2) L Y M A S E T U B U
+3) A L A C A J Y R U L
+4) 10 8 1 3 10 3 696
+5) A I B E F A T E C U
+6) T I S E Z A S A L O
+7) 4 1 8 3 8 9 427
+8) A M A S E P I R O S
+9) A N L A R S O S A B
+10) 6 3 6 3 8 8 674
+11) V U S E Q A T E T I
+12) Z E R E S E R A M I
+
+Tirages du match 16
+1) 10 50 10 7 25 6 946
+2) I L O S A L O G O R
+3) H E H E L I S I X O
+4) 9 50 5 7 4 8 840
+5) I L O D U R E N U S
+6) U L U T I H E S A T
+7) 4 75 3 10 1 25 785
+8) A C I G E N I M U T
+9) N A V A N U B O T A
+10) 7 10 3 25 10 4 320
+11) E N E V I T I T O W
+12) A N O V A T A B E I
+
+Tirages du match 17
+1) 10 9 3 8 75 100 790
+2) T A R O S E T I T I
+3) J I V I L O T I P S
+4) 7 8 4 2 7 8 171
+5) G E T E D O L I L U
+6) V E T E T U N A F E
+7) 8 5 6 3 7 2 406
+8) D O Z Y M U L E N I
+9) N U N U R O L A S A
+10) 7 3 7 8 6 10 549
+11) S U M E C A T O L I
+12) N E S O C I S O L O
+
+Tirages du match 18
+1) 8 8 6 2 1 6 253
+2) S A T A M E F E L O
+3) T O N O T O R E Q T
+4) 8 1 9 9 6 2 275
+5) L I M A T E C A T A
+6) R U S A S A S O R A
+7) 9 75 50 6 4 100 712
+8) R E S U T U C O N U
+9) T A T E R I Z E S N
+10) 4 10 1 4 2 50 898
+11) M I B A C I N U L O
+12) C O D O D E S A R E
+
+
+Tirages du match 19
+1) 9 5 4 8 10 3 732
+2) T E C U N E X E T I
+3) L I L R E W E Q E M
+4) 8 6 4 100 9 7 671
+5) C E T U R U Z O N A
+6) R A T I T I R E R A
+7) 100 2 7 5 4 10 803
+8) E N I S A F E R I S
+9) E R E Q I M E V U T
+10) 8 1 5 6 7 10 185
+11) E E C A R O N E R O
+12) O D A S U L I S E N
+
+Tirages du match 20
+1) 1 8 10 5 7 9 883
+2) N E P A R A S O R I
+3) E V I S E S A K E S
+4) 5 6 4 6 1 5 116
+5) L E C A N A S O P I
+6) E M E M E C O R I R
+7) 25 8 4 75 4 6 859
+8) O R A M A N U V E R
+9) C R A D E D O T O C
+10) 10 1 50 25 6 5 939
+11) C E N I D A M I R E
+12) E Z Y F O R E R E T
+
+
+Tirages du match 21
+1) 1 4 9 8 2 5 498
+2) R O C A P A S U T E
+3) N E R E S I G E R A
+4) 4 3 8 5 8 9 887
+5) R A B U R A X E M U
+6) N I T I G O B A L I
+7) 1 100 4 2 3 7 189
+8) M E Q E S O S E R U
+9) S O S O R A T U M O
+10) 3 50 4 10 5 9 314
+11) R M U N S I P E R O
+12) G E N I M I V A C E
+
+Tirages du match 22
+1) 6 3 9 25 5 75 539
+2) T E N E R E W O N O
+3) P E S E S A S I T O
+4) 50 8 7 4 3 100 939
+5) G I R I S O Q E D O
+6) T E P E L I S U M U
+7) 10 7 1 4 4 3 294
+8) R A B A M U S O N N
+9) D A H I R O K I R E
+10) 10 75 9 3 5 4 204
+11) X U R E V A D A R I
+12) S I V I P A C E N U
+
+
+Tirages du match 23
+1) 1 7 100 7 8 2 178
+2) S E R E R E Z I N I
+3) V P E D O T I N E N
+4) 100 6 3 5 1 5 188
+5) S A M A D U Q I H I
+6) P E M E R I B I R A
+7) 6 8 10 8 75 3 166
+8) G G E S I T E S U B
+9) T E I P E E S A G U
+10) 8 75 3 8 50 5 883
+11) S E S I L I T U V U
+12) N O V O T A D O S U
+
+Tirages du match 24
+1) 1 100 8 10 5 50 946
+2) T U R E S U H E T A
+3) S E L E M O L E R I
+4) 2 5 4 3 9 4 578
+5) R E S U X E S O C U
+6) N Z A B O K A N E J
+7) 6 10 9 8 4 6 224
+8) L I R E M I S I G E
+9) I R I R U P E F E X
+10) 75 6 3 5 100 6 715
+11) T I R U Z I L U I Q
+12) C E T I J E C U Z R

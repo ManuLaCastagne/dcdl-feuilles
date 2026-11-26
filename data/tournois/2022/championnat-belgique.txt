@@ -1,0 +1,144 @@
+3 10 8 5 6 10 102
+E S A P O T I N A D
+S I X I M O N E C I
+4 9 2 7 50 2 996
+S D O C E N A B E L
+E E R O S E L I T E
+6 8 9 25 4 3 171
+A R E T E T U Z O G
+Q E T O H A P E T Y
+7 2 6 10 5 6 274
+M F E S E C U N I M
+O I H A M A L A S A
+
+7 4 50 10 10 5 823
+A L E B U P U D E L
+N E N O D I L A M E
+3 5 2 9 6 1 491
+C D E R E C E T A R
+E A M U N I B E R I
+1 3 100 8 6 9 134
+O R E H A P E S E S
+T O L O G E F E S I
+75 7 50 10 9 2 316
+L N A C O W E M I N
+A O N A T E G A S E
+
+9 50 10 3 1 2 446
+O T E S E G E S A C
+W E M A R E G E M E
+8 5 8 7 25 1 501
+B M U R I S E S I C
+I I R O Q E D E C E
+10 4 7 3 100 5 903
+I C I R A L E S E N
+V E C U T I S E P A
+50 75 5 3 5 9 516
+T L E H A L I C E N
+E E R O T E R U N E
+
+8 4 1 7 9 6 197
+I F U K A P A M I C
+V A T A R O S O M O
+8 7 5 5 3 9 288
+L S I S O N O F A R
+A O N E B E N E R E
+3 2 1 25 4 50 546
+O M A M U S E T E N
+D I C E T E S E C E
+1 8 75 3 2 25 572
+B B O V I D E R A L
+E A T I D A D A T I
+
+6 50 10 10 100 9 320
+I M O T U C E L E N
+L A J U M I C I N E
+2 6 1 75 8 5 735
+T C O V E C O N E N
+E A C I S I N E R A
+7 3 5 2 9 1 218
+E N A D I G E R U N
+T I T A R O N A F A
+10 7 2 6 10 4 781
+M S E L I R E R E S
+I A T A C E D E S E
+
+10 25 5 1 10 4 275
+E N A W A M A T I C
+D A N A T A S E T E
+5 9 3 2 1 50 819
+H S E N A B I P E N
+U U N O T I G E V E
+2 7 7 4 75 6 456
+E L E N E M E B E C
+R U F E N A D I B A
+10 9 75 25 1 6 160
+S T E S E G E S A G
+E E L E N I P O S E
+
+8 5 50 1 9 3 179
+E N I T O S I T E C
+N E A C G I S A L E
+1 4 3 6 2 5 321
+T B E G O R E S U S
+A I V U R O H A N A
+75 7 6 4 9 10 909
+E P E C U C E T E S
+S I T U S I Q A S E
+9 2 1 10 9 7 248
+M S E T I R A S A R
+O E Z O H O M A N I
+
+
+50 6 8 25 9 1 600
+U Z E T E X E L I R
+R I N A F A S E N A
+4 10 3 3 5 8 524
+N L E N A S I T O S
+E U L U L A D A S U
+100 2 7 2 1 4 295
+E N E N U R E S E G
+V E R A M I W E C I
+6 1 7 5 3 4 996
+M R O J E N A H E N
+I I P E S E C U Q E
+
+6 4 7 5 5 25 953
+O N O S A N E R À L
+S O B E C A D U T U
+6 3 100 4 10 10 477
+N L E P A S A V E N
+U E R O H O Q O N E
+9 1 3 7 50 8 302
+E D E R E T E R U L
+P I N E B A B U N I
+4 100 7 5 6 3 328
+T C E M E S I X E C
+I S E T O W U R O E
+
+8 50 4 3 6 9 177
+U M E T I S E S U S
+C O R A C A R I R I
+2 7 1 4 9 10 235
+T L E R E S O M E L
+A I B I J E N A F E
+1 6 7 10 5 2 286
+U G E S U T E C I S
+D E L A L U S U N A
+7 3 4 25 2 8 373
+L B O X E N E S U T
+U U S E H A R E G U
+
+
+5 10 7 50 1 100 654
+O R I Z O H O N I R
+N O S U T E S E C O
+6 3 75 9 2 8 562
+N M I G E N A D E L
+O U P O F I C E L A
+25 8 10 5 9 1 911
+U N A D U S E R A T
+R E T E J A N I B U
+5 35 4 75 3 100 321
+W P E R I S U S O S
+E E R E N E B E D E

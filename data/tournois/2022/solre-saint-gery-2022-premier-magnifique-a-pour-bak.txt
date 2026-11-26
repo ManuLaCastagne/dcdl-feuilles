@@ -1,0 +1,108 @@
+1) 4 50 25 10 3 7 536
+2) E T E L I S A S O C
+3) N E Z A N E R O P U
+4) 4 9 3 6 7 9 687
+5) E T E M E S E T E T
+6) T A T O G E D E S E
+7) 1 75 5 1 2 8 528
+8) E C O F U S I L A H
+9) E E B E E S A Y J A
+10) 8 5 50 7 3 7 841
+11) A L E S I G E X I N
+12) H A C E S I T U S O
+13) 6 10 9 2 8 4 701
+14) I M I T U T I D E S
+15) R I N A M I B U Q U
+16) 5 1 2 1 75 9 348
+17) O D I R O D I R E R
+18) A E T O A C A A F E
+19) 9 25 8 50 9 1 976
+20) A S E P E D E D E N
+21) G E S E N U L E R A
+22) 2 4 2 1 75 10 645
+23) U F U R I R E R I C
+24) S E M E N I G E R O
+
+1) 8 2 75 3 1 25 341
+2) O N U S E V I C I S
+3) C U C A M I S A T E
+4) 6 2 50 10 9 1 732
+5) D N A N O S E T E N
+6) I U C A N E F O R O
+7) 6 5 10O 8 9 7 566
+8) I S E S U B E N E L
+9) S U L U R E R E R A
+10) 5 10 2 9 1 8 800
+11) R R I T E T U H A S
+12) O E P E S E R O M E
+
+
+1) 10 7 9 75 10 2 266
+2) U T U V E R I S E P
+3) N I S O F E T E Z E
+4) 25 4 8 7 50 6 657
+5) P T I H I D U S E T
+6) I I N E S A S I F A
+7) 3 9 1 2 1 5 604
+8) U R E L O L A J E N
+9) T I N E T U R E R I
+10) 7 3 10 7 1 2 322
+11) H S A D O V U N E L
+12) E O M U Q I L E S E
+
+
+
+1) 9 100 1 8 10 9 636
+2) U S U S A S E D A B
+3) R A F O S O M O D E
+4) 2 10 5 6 3 8 603
+5) L W A P E F O C I T
+6) E E T U M E S I C E
+7) 2 6 75 3 7 7 640
+8) I S E R O T E B U C
+9) N I R E M I D I N E
+10) 10 3 5 50 6 5 794
+11) S P I S U N I H I V
+12) A O P E J U C E T E
+
+
+
+1) 1 75 3 25 9 6 290
+2) I R I R E L E S A C
+3) R I V U R E P U H O
+4) 9 4 5 5 10 100 490
+5) N D E F I T E P E S
+6) I E S E E P U E L O
+7) 2 8 2 7 7 50 703
+8) O L I S A R O C E S
+9) B A N A C O R E C E
+10) 3 4 7 10 2 5 975
+11) T R E T I N E Z O N
+12) I I P E T E T E S I
+13) 3 8 1 6 75 6 762
+14) O L I M E N A G A S
+15) O U T A A F A E L I
+16) 9 2 5 25 9 50 325
+
+17) 2 7 25 1 2 10 793
+18) A B O R I V A T A P
+
+
+
+
+1) 4 75 4 8 6 1 201
+2) A F U S A V A T E N
+3) F E R E T E L O R E
+4) 50 2 100 25 6 7 334
+5) S R I L A S O C E C
+6) E U S E S I V U G I
+7) 2 10 1 3 9 10 127
+8) L L I P S I H R O M
+9) E I S O A G E A B U
+10) 2 6 50 1 6 3 480
+11) R R E H U T O D U R
+12) I E C A S I P A P A
+13) 1 10 25 4 5 5 350
+14) E R E B O L E P E T
+15) N O B E L I R I N I
+16) 9 4 10 100 9 3 974

@@ -1,0 +1,102 @@
+1) 9 3 6 1 5 75 847
+2) I S E N E S E R I H
+3) N U D A N I S U T I
+4) 50 4 25 8 7 8 399
+5) I Z E S E F I L U T
+6) T A R I T E S A N I
+7) 5 6 7 10 2 1 574
+8) E T O N E S U B O V
+9) K E B A C U L E H O
+10) 6 100 8 75 3 10 775
+11) N A O A Y L L N T E
+12) S E R O L A S A N O
+13) 6 10 2 25 7 4 807
+14) A R U S I R A S I L
+15) L E N O T E R U S E
+16) 50 3 9 8 2 9 828
+17) E M E S E C I X E G
+18) P E G E R E S A C U
+19) 50 100 8 7 5 2 161
+20) E P O S E L U M E T
+21) R A S O P I C E R E
+22) 3 7 4 9 1 5 125
+23) A T I F A T E T O C
+24) C E N E S E R I G A
+
+
+1) 10 1 50 5 2 1 841
+2) E C E N E D O K U M
+3) T E C E Z E R E B E
+4) 8 10 3 5 75 3 830
+5) I N E C E S O M I S
+6) C A C I M E H O T I
+7) 7 8 4 9 6 100 961
+8) E L I N E C E R E C
+9) F E S E G I L O S I
+10) 7 25 2 8 50 7 256
+11) U T I R E P A N I D
+12) S E V E T E R I R O
+13) 10 1 6 5 2 3 379
+14) E G I C E L A S A L
+15) B O F E S E T E S A
+16) 4 8 9 1 75 4 123
+17) U M E N U S A Q E R
+18) J A T E R U S E T A
+19) 8 3 10 6 75 25 980
+20) E B I T I F E R E M
+21) T I L A H E L A N O
+22) 4 6 9 7 7 10 452
+23) O T U L A P A D A G
+24) R U P A H E D I S E
+
+
+1) 100 1 10 5 5 7 929
+2) I S E N A S U R E F
+3) P E D E S A F E H O
+4) 6 2 10 2 1 6 860
+5) E S I N U T A R O M
+6) S E R I S I Q I C I
+7) 7 8 9 4 3 50 335
+8) E R U N A R O L A F
+9) R E N E T E L U R E
+10) 5 7 50 5 1 8 135
+11) E M E C O N U V E N
+12) L A S I P E R A V E
+13) 10 75 3 3 1 10 689
+14) U L U S I S U C I L
+15) S E P A L O T A T I
+16) 8 7 4 9 4 6 163
+17) E N Y H E B O S E S
+18) R I L E R E C E D A
+19) 7 10 10 6 8 4 883
+20) E S A L A M A T O N
+21) S A R E P U T E C E
+22) 7 3 25 2 5 75 809
+23) E M A L I M E G E B
+24) T E S I T I S E B A
+
+
+1) 75 100 4 9 1 4 303
+2) I P U R A R U C E R
+3) B E R E Q E N A F I
+4) 50 3 8 10 25 10 417
+5) O C E S E C U S E S
+6) T O S E M A H I J A
+7) 6 6 7 9 2 3 794
+8) U L E P O S E S E S
+9) R O S I L E L U B I
+10) 50 25 8 4 7 7 369
+11) E R U S E S O F A T
+12) R I T I G I N E D E
+13) 75 3 6 8 1 5 388
+14) E R E D U N A R E T
+15) B E R E N A L A T A
+16) 5 9 9 6 3 2 404
+17) I C I P E M E K E M
+18) C A N Y V E C O N E
+19) 4 3 8 9 1 7 491
+20) A N I M A D E L E T
+21) T O S U N O S E S E
+22) 5 75 10 8 25 9 889
+23) E S E R I S E N U T
+24) N A T E R O R A T E

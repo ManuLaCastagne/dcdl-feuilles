@@ -1,0 +1,121 @@
+1) 10 5 9 100 8 4 910
+2) E X I V I B I T A L
+3) T E R U R A R A S A
+4) 3 10 75 8 5 7 208
+5) E G E M E R O R I N
+6) T R O L U P E P I M
+7) 50 75 10 5 2 3 714
+8) U T A D O S I T E S
+9) E U V O P U L I W A
+10) 25 4 6 1 7 2 952
+11) A W A J E R I T E S
+12) I C E R I B A N A R
+13) 8 75 1 50 8 3 642
+14) E S O L U R I H O C
+15) N S O T E L E S O T
+16) 75 8 1 4 7 10 156
+17) A S E L U N O S Y F
+18) T R E Q A L E C O S
+19) 8 7 1 4 100 5 284
+20) E N E M E S Y R O T
+21) P E S A G E N U H A
+22) 7 6 50 9 5 3 653
+23) I E V E N E S O M A
+24) N S U N A M E P I F
+25) 5 5 4 10 10 8 435
+26) E K E G I S A H A J
+27) A U T U S E S O S E
+28) 2 4 1 1 8 3 850
+29) U Z O R U N E R O T
+30) C N A C E C I D O L
+
+1) 8 4 5 50 10 9  954
+2) F W U R A N O E S A
+3) L O T E R E P O M O
+4) 5 3 8 9 3 1  211
+5) R O E G E S I M A I
+6) T O S E R U M U L E
+7) 4 10 6 2 3 5  907
+8) B A E S O S U S E Q
+9) E E N U T I L E N A
+10) 3 8 2 3 1 100  890
+11) C T A R E F A M I B
+12) L I G A T I C A R E
+
+1) 5 8 100 6 9 25  712
+2) O O G E T E M I R E
+3) S M E D I T I R A R
+4) 0 4 3 7 9 5  827
+5) I T O S U S O P A D
+6) N R E L A R O N E M
+7) 4 50 2 10 1 8  141
+8) E N Y L A N E T E N
+9) N E V E S E T A T I
+10) 75 6 10 4 1 8  378
+11) A N E D O Z E L I M
+12) O P E R I N O S O R
+
+1) 25 4 5 2 5 2  926
+2) U C I R A T O D A T
+3) R T E S E R U N U M
+4) 25 10 50 5 8 75  749
+5) E V A M O V A R U L
+6) E O T I S U N U H O
+7) 100 50 7 25 8 1  915
+8) E G A M E T E N O T
+9) G R E R I L A M Y R
+10) 5 10 8 1 2 7  939
+11) A M A R A S I T O S
+12) E A R A V I C I G U
+
+1) 100 2 10 10 75 3  388
+2) M E L E S I Q E T U 
+3) B T E V I Z U V O L
+4) 6 50 1 2 2 9  404
+5) G E V U S E C E J A
+6) E U L O L O C E R A
+7) 9 1 3 50 10 2  421
+8) C A R E P E T U M I
+9) N L I S I N I N O R
+10) 25 6 2 2 3 5  170
+11) S O P A R A R A N E
+12) A O T U D O R I M I
+
+1) 25 9 75 1 3 8  408
+2) R E L E R A F E R A
+3) H S E D E R E T O R
+4) 8 50 25 9 100 10  696
+5) M I N U M I C A B U
+6) A O Z I T U S A M E
+7) 50 5 75 10 25 1  445
+8) R E T I C I G E V U
+9) S T E L E D U Q E M
+10) 5 10 10 7 1 3  290
+11) L U R O R E C A T O
+12) U I S A L I N E L O
+
+1) 9 8 9 6 2 2  856
+2) C O R A W A C U N A
+3) L D O N A D E N E D
+4) 1 7 4 3 75 4  158
+5) S O F A R O R U L E
+6) I A R A C E F I X E
+7) 9 4 100 6 1 10  284
+8) L EM E S E S E J U
+9) R L O V U T E T E L
+10) 8 6 4 3 6 2  649
+11) F I B U P O R E R E
+12) L I E S I R I L E E
+
+1) 2 7 1 10 8 9  993
+2) G A S U H A C E L I
+3) C R A R E T E B O N
+4) 50 25 4 3 9 6  475
+5) T I T O D E Z U L E
+6) E E A T C S O N I A
+7) 25 50 1 3 100 1  500
+8) C E N A K I N E S U
+9) S C I S I C A S E D
+10) 5 8 7 10 50 2  324
+11) G A L E N E R I P O
+12) E O R A S E S E M A

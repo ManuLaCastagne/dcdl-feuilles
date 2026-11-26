@@ -1,0 +1,607 @@
+1) 10 25 2 4 9 100   795
+2) E P O S E C E T U O
+3) I R E T I C E W E A
+4) 8 5 75 5 4 50   250
+5) V A R U S O J Y S U
+6) I V E S E S A R I S
+7) 6 10 7 7 1 8   616
+8) G E S E N I D E N T
+9) E C E N A R I S I D
+10) 9 6 1 2 3 3   544
+11) C A H U S I R O R V
+12) S O B A N E T O M E
+13) 9 75 1 4 4 9   838
+14) O S E S E S E M A T
+15) R E D U T A T E R E
+
+
+
+1) 9 1 8 2 6 10   211
+2) E S A T I J A M I M
+3) E R I L U T E T E C
+4) 6 5 4 10 8 1   735
+5) F E H O N E N E G P
+6) U N A R A R O L S C
+7) 25 100 2 75 3 7   780
+8) I R E S I L I R B R
+9) T A C A G O N I M M
+10) 7 50 9 3 5 4   977
+11) V O S E L I T A Q E
+12) P A T I C E T A A E
+13) 5 10 10 2 1 7   732
+14) T A J E L E X I R E
+15) O N A H O R E S F R
+
+
+
+1) 7 8 5 75 3 1   264
+2) Q E L U L E M O L A
+3) I R I C I M O N U M
+4) 10 6 6 25 4 7   183
+5) E M O N O N I N O S
+6) S I T U C I C E L U
+7) 10 9 3 8 1 2   777
+8) E B E D I S U R O O
+9) F O S A C E T E S E
+10) 9 100 2 5 50 4   353
+11) U R I J U S E G A M
+12) O D I M U R U T O L
+13) 5 6 4 50 1 7   551
+14) R E M E F I L U R R
+15) E F O W O N E R N L
+
+
+
+1) 4 2 10 1 6 10   610
+2) A P U L I T I T C T
+3) A N E N O G I S R Q
+4) 3 1 50 7 8 9   797
+5) K A C U H U O E O E
+6) U L U N I N E R E P
+7) 8 9 5 4 6 100   332
+8) E L I T E D A S O O
+9) M I F E Q O L O O E
+10) 3 5 25 7 75 2   228
+11) P O N I R I S O S O
+12) N O N E Q E G U S V
+13) 3 8 3 10 6 5   735
+14) B I M E N E G E R A
+15) A B E L A L I R R R
+
+
+1) 5 50 3 25 75 4   152
+2) D U R E D E B E U I
+3) U G O Z E T E R E L
+4) 6 3 10 9 10 8   876
+5) O T I B O C I S A E
+6) O N O C I N O C I E
+7) 100 5 2 6 2 7   322
+8) I R E R E P A T E A
+9) W E H E B A O U A I
+10) 1 100 4 50 4 5   295
+11) S E R I N I C I S Y
+12) C O R E R E Q U O A
+13) 6 7 8 7 9 10   411
+14) E N O S I M U S U E
+15) U N E T U R E W Y E
+
+
+
+1) 2 8 1 8 2 6   501
+2) N E C E T E S I S A
+3) H E R E L E S I V A
+4) 75 6 9 7 50 7   238
+5) I S A R I S Y F E S
+6) G I C I C O V A T E
+7) 100 9 10 1 25 3   196
+8) N I R I X I Z U W E
+9) U Q E R I F T C V K
+10) 4 5 10 5 3 4   124
+11) O N E R O L E L E R
+12) E S E F E L U I E A
+13) 10 4 2 1 7 3   382
+14) O T O R E N U N A T
+15) S U J E R I N I S O
+
+
+
+1) 9 1 7 10 100 2   190
+2) I T I S U R E X E E
+3) R O W U D I C E M S
+4) 6 10 6 3 25 3   725
+5) V I K A T I H O S E
+6) G A S O S E I I I U
+7) 4 9 5 50 1 7   514
+8) H A L E Z U P U B I
+9) E G I T I S A M O K
+10) 5 6 7 75 2 25   873
+11) N A R I S A R I A U
+12) A R O N O G O L E C
+13) 1 9 8 2 3 5   669
+14) T Y D A T E S I Q I
+15) U D U R A S A Q L R
+
+
+
+1) 9 7 7 6 10 4   891
+2) L E G E L E H E S B
+3) O G E Z A N E A O I
+4) 3 5 75 6 2 8   618
+5) P O R I S I C O T O
+6) N A T U R E D E L R
+7) 10 25 3 50 5 1   956
+8) O R I T O R U R E P
+9) O S A K E R A G I R
+10) 5 50 3 100 10 5   163
+11) M I P A N E M O S F
+12) D O N A S U R U S I
+13) 2 9 4 3 10 25   116
+14) U S O B I N O Q N T
+15) N O R A N A C I S N
+
+
+
+1) 7 9 25 9 1 3   746
+2) T E S E G U R I V S
+3) E N E D I C E R O I
+4) 8 10 75 100 3 2   418
+5) A R E S A P S R S T
+6) H E N A S I P A L Y
+7) 8 6 4 5 1 2   582
+8) O L E T E S E J A Q
+9) G E T A J U R E S O
+10) 8 100 10 6 4 5   949
+11) E C E S E R I S A U
+12) P A T E F I E I O I
+13) 1 3 2 2 8 7   951
+14) R O H I M U Q I T A
+15) U N A N O F A R E W
+
+
+
+1) 3 8 2 4 7 10   258
+2) I R A Q I T I T O L
+3) N U M I L A R E A O
+4) 1 6 2 50 6 25   760
+5) S E N I N A S Y N C
+6) E F E M E C A G M F
+7) 10 5 100 4 1 3   726
+8) R Y L E N I L O S E
+9) T E L E S E B I M A
+10) 9 5 8 7 75 9   726
+11) I C E R O C I V O R
+12) S O T I P I M I E E
+13) 9 2 75 6 3 3   215
+14) N I N E S U R U R R
+15) E S E M U L A S E T
+
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencé à 09:11:22
+
+1) 6 5 7 100 2 3   794
+
+2) Y M A N U R O M L N
+
+3) M I T U R A T A S Y
+
+4) 10 1 1 6 8 8   422
+
+5) U S E N E T I M E S
+
+6) E F E T O C O M E S
+
+7) 5 25 3 75 9 4   420
+
+8) L E S O X A Z A N O
+
+9) Y B A C I D O R I R
+
+10) 7 10 4 9 50 2   440
+
+11) O R E R E N U R E T
+
+12) G A N E R A J E C I
+
+13) 9 1 50 5 2 7   398
+
+14) I N U R E R I T A E
+
+15) E T E C I B E S U W
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencé à 09:38:57
+
+1) 10 3 5 4 7 8   655
+
+2) S I C I C A L O E O
+
+3) A D E S E P A M O E
+
+4) 50 3 4 6 9 8   726
+
+5) R I S O D E R E C O
+
+6) U L U M I T I N O C
+
+7) 1 6 25 2 9 7   704
+
+8) T A S I T O R A R O
+
+9) U C U L U V O N O S
+
+10) 2 100 1 5 75 10   391
+
+11) A G U N O R I V O P
+
+12) T O R U N U S Y A U
+
+13) 50 4 75 3 8 2   478
+
+14) A W O H E S I F A T
+
+15) J E G E C E T O I U
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencé ŕ 10:21:38
+
+1) 5 7 9 4 9 4   691
+
+2) U P E N O R A T Q H
+
+3) E D I P I N A R E T
+
+4) 10 1 6 2 3 100   536
+
+5) I N U T I P A H A L
+
+6) A T E S A T E M E T
+
+7) 7 8 50 5 75 8   775
+
+8) N O N U R O M E R S
+
+9) U S E R A T O Z A F
+
+10) 6 10 4 3 3 8   538
+
+11) E C I Q E N A S O J
+
+12) O F E V O T A S M R
+
+13) 100 8 5 7 1 5   809
+
+14) R O T E C U S A R T
+
+15) I T O R E R O L A I
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencé à 10:53:15
+
+1) 9 1 2 3 1 7   598
+
+2) B E R A B E T E R A
+
+3) O R E L O S E P I T
+
+4) 25 7 5 100 2 5   141
+
+5) E R I S A N I D U R
+
+6) T E R E D O N I R E
+
+7) 50 4 6 4 10 8   206
+
+8) L O N I L I S U G T
+
+9) I D O S U N U H G T
+
+10) 10 9 1 3 6 5   996
+
+11) S O R E S Y M E F R
+
+12) Q A T A T E R O F I
+
+13) 9 6 7 7 75 2   114
+
+14) I F U M E L E R S X
+
+15) L E L A N I S E F G
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencé ŕ 11:31:43
+
+1) 9 75 10 4 8 1   389
+
+2) U L A S A R O R Y A
+
+3) I R E M A N O R I E
+
+4) 4 25 7 5 2 3   793
+
+5) L A N E M E R O J I
+
+6) R O T I R A F A T E
+
+7) 3 5 8 2 100 50   527
+
+8) B E R O M E T U O U
+
+9) A T U S O N E S O P
+
+10) 7 9 50 1 25 6   127
+
+11) R O M I S O R I M E
+
+12) E N I Q I N U L U T
+
+13) 75 3 8 5 6 10   502
+
+14) A C U S A S A N C T
+
+15) I S A V O D A X E T
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencé à 12:01:58
+
+1) 7 2 9 100 3 75   470
+
+2) A Q I S I T U M E L
+
+3) Z A C O T E L S C D
+
+4) 25 10 1 1 6 4   289
+
+5) E L I M I P I D U N
+
+6) L I T E T A L U T O
+
+7) 6 7 5 50 4 10   592
+
+8) N A S A R E N T S N
+
+9) N E N E S E G A C N
+
+10) 6 75 10 8 1 5   866
+
+11) R A T A N O D E T U
+
+12) O H O T E Q E S E N
+
+13) 6 9 10 9 7 2   921
+
+14) S I T A R O T U R G
+
+15) M A N I C I S U A I
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencé ŕ 13:30:48
+
+1) 75 3 1 10 6 6   167
+
+2) A B U S I S I R O R
+
+3) Y J I B E T I S N C
+
+4) 50 5 7 10 9 4   223
+
+5) O J O N E S O T N T
+
+6) A S O D U N E B E E
+
+7) 9 1 2 25 100 4   519
+
+8) N E L U H U N E T U
+
+9) E F E S U D E Q E R
+
+10) 9 1 3 4 4 8   898
+
+11) A H E L I T U H A L
+
+12) T O R I M E L O R E
+
+13) 100 9 2 75 2 1   835
+
+14) A Z U S A C E H I R
+
+15) E R A L E Q E L O B
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencé à 14:00:51
+
+1) 9 7 2 6 25 3   330
+
+2) U L E D U G E C E G
+
+3) N E P U L O M A M A
+
+4) 8 5 4 75 1 1   469
+
+5) E T A R I C I T E R
+
+6) N I B O C E L E E A
+
+7) 2 4 50 10 10 6   545
+
+8) C E R E L O F A P E
+
+9) O R U S E R I S O Q
+
+10) 9 8 100 3 5 7   975
+
+11) O C E T O L M C R X
+
+12) A L A N E S I M B R
+
+13) 9 3 2 10 100 6   879
+
+14) L E L E S U N U L N
+
+15) E H E M A S E R A O
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencé à 14:40:04
+
+1) 4 75 5 9 100 8   637
+
+2) E N A C A L E N I M
+
+3) E S I R I M I W U R
+
+4) 8 6 25 10 3 50   616
+
+5) E N A G E S A C C X
+
+6) T A S U S I S I R U
+
+7) 2 3 2 6 9 7   506
+
+8) U N I T O T O S E O
+
+9) O T U L I S E K E V
+
+10) 1 4 5 10 7 1   451
+
+11) E R E C A T O L L S
+
+12) M I M I S E N E H I
+
+13) 4 5 1 75 25 2   500
+
+14) M E M E L E R I R A
+
+15) E J O R I S I N N T
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencķ Ó 15:07:54
+
+1) 4 2 8 50 10 6   530
+
+2) R U D O L I S T Z M
+
+3) A X I S Y B I B E E
+
+4) 1 3 7 2 4 7   608
+
+5) C E P E M E S U T A
+
+6) B O K O S E R U L O
+
+7) 6 1 8 75 25 5   277
+
+8) E L E S A L A G C T
+
+9) N E T E B E S O L O
+
+10) 9 10 5 9 3 100   792
+
+11) S A R A N U Y O O O
+
+12) E P O R O R E R W Q
+
+13) 100 8 75 7 8 25   447
+
+14) J E F E M A C A U A
+
+15) R U Z E N E T E A A
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencé ŕ 15:48:50
+
+1) 6 2 3 4 3 7   298
+
+2) E Z O N E B E N U G
+
+3) N E C A G O R A N I
+
+4) 1 75 2 10 50 25   407
+
+5) I C O R I S A C I S
+
+6) E F E L U S E R U C
+
+7) 4 7 8 5 100 9   371
+
+8) S I L E N E R O T O
+
+9) L E C I C E S A T I
+
+10) 5 100 9 8 8 10   234
+
+11) U R I M O P O R A R
+
+12) E S E C I R A T E Q
+
+13) 4 1 3 25 50 10   693
+
+14) D E S E M I S E N A
+
+15) M E T A Q E N E B O
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencé ŕ 16:19:12
+
+1) 9 6 5 4 8 8   930
+
+2) N A T I R I W E G C
+
+3) N E L U D E X I T O
+
+4) 1 10 75 1 100 3   494
+
+5) E G E L E S O B I D
+
+6) B E M E S E V A R O
+
+7) 7 6 50 25 2 7   158
+
+8) V U T E N A M I L I
+
+9) D I D U R O T O O A
+
+10) 3 10 2 9 5 4   626
+
+11) I R E N O S I R U L
+
+12) T A M E R A V O A E
+
+13) 25 1 50 6 5 3   455
+
+14) E J I T U N O R E S
+
+15) E S E F O F O I A E
+
+
+#Tirages du Duplicate/Match du 30/06/2024 commencé à 16:54:22
+
+1) 1 8 100 6 5 1   884
+
+2) A L E N O M U B A L
+
+3) M I S I L O C U T A
+
+4) 4 6 75 4 10 5   691
+
+5) Q U S E R A T I M E
+
+6) R U V E R A T U N I
+
+7) 8 3 7 9 7 2   301
+
+8) U L E R E F E T S Z
+
+9) E R E L I T E S A C
+
+10) 5 10 5 50 8 3   553
+
+11) E D E T E R A N T R
+
+12) S E C U N I T E V A
+
+13) 100 4 1 75 6 1   635
+
+14) O S A L I P U Z O L
+
+15) R I D A N A L E I E
+

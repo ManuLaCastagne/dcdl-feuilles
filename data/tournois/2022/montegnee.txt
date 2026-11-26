@@ -1,0 +1,119 @@
+1) 75 1 100 3 2 4 749
+2) E R E S E D A L E R
+3) G I L O P E H A S U
+4) 2 4 5 7 25 10 687
+5) S R E Q I G E S O F
+6) E E M E S I T I S E
+7) 1 7 6 5 50 3 815
+8) E L A R E T E R E R
+9) N U D I S I S O S E
+10) 6 10 9 100 4 5 942
+11) C N E S I S A L E F
+12) O I Z E N I R E T O
+13) 3 9 7 7 3 1 965
+14) I P Y R A N U D O F
+15) V E N U C U N I L A
+16) 25 50 8 2 2 10 218
+17) U N O N E T U R A P
+18) C E M E S E L E T A
+19) 7 4 75 10 6 8 889
+20) S N U M E P E R A L
+21) A O C A W A T A G A
+22) 25 9 50 3 1 5 298
+23) E D O R I P A C E R
+24) S I S E C O S A H I
+25) 1 10 6 4 2 5 339
+26) M S A B U X A V E S
+27) U E G I B U R E N E
+28) 7 50 9 10 8 5 926
+29) A M E T O N E L I L
+30) T O R I C E H O D E
+
+
+1) 7 1 100 50 10 10 192
+2) U C A S E L O S E D
+3) D A N E C A C I P E
+4) 6 3 8 4 1 5 432
+5) D S E T E S I C O R
+6) I I T E N I L I S I
+7) 9 25 8 6 4 3 409
+8) E R O H A N U S O F
+9) B I L E L A P E C U
+10) 3 9 2 3 25 6 515
+11) 5 7 1 6 8 7 330
+12) E X E M E N E D A P
+13) M O C A R I D O N I
+14) 4 100 50 5 1 8 581
+15) S M A V E Z E W O R
+16) O O S E T E L O S E
+17) 8 5 2 6 50 1 712
+18) I C E F E L E N E H
+19) H A N I P E S O K E
+20) 100 8 1 7 3 2 985
+
+
+1) 3 4 10 8 3 6 569
+2) U N A R E P A R I R
+3) S E S O N E S Y N O
+4) 2 6 1 5 100 25 586
+5) P L E R O G I S U L
+6) O E N U T A C U S U
+7) 75 2 50 5 9 9 240
+8) E R U V E T E H U G
+9) L O S E T E R I D E
+10) 10 4 100 50 25 3 373
+11) 2 5 1 75 9 2 355
+12) I W A B A C E H E N
+13) D E R A L I L U S E
+14) 8 8 5 6 3 6 274
+15) M G U L A B O S I M
+16) E A J A N A T I P E
+17) 9 8 4 3 7 75 597
+18) A T I P A T E C U B
+19) D O F I R E N E N A
+20) 2 1 4 25 6 3 861
+
+
+
+1) 6 75 1 9 10 5 584
+2) U R E T A S E T E H
+3) N A N E N O F I S U
+4) 7 2 8 50 6 2 270
+5) S B U R A N E S O N
+6) E A M A P O L E C O
+7) 4 4 7 1 3 9 681
+8) A D A N E M A Q I S
+9) T E R E N A S E L U
+10) 6 1 7 7 5 75 496
+11) 4 8 6 50 10 100 331
+12) E M E T E R I L E Z
+13) S E F O S O S E N O
+14) 9 25 4 2 9 3 200
+15) S C I T E R E H E H
+16) E O L E F E F E C I
+17) 7 7 4 10 9 6 632
+18) A M E V E T A R A S
+19) R A G E T O L E T E
+20) 1 5 6 5 2 2 725
+
+
+1) 9 6 3 1 75 3 105
+2) E D Y R I N A T E S
+3) R I M I D A S E L U
+4) 100 5 8 7 8 10 986
+5) T L A T E R U P E M
+6) O E F E L E S E P A
+7) 2 25 1 9 7 50 673
+8) I H E M O Q E S E R
+9) W A P E R A P I R A
+10) 10 4 75 5 10 4 601
+11) 25 7 50 100 5 9 140
+12) E Z U L A G E R E S
+13) P E S E R I T U N A
+14) 3 8 1 1 7 6 793
+15) C S I J O C I N U D
+16) O I L E F E R O T A
+17) 4 2 75 6 6 9 336
+18) I N E S A T O N I M
+19) C E S A S O S O T E
+20) 3 8 9 5 2 1 102
