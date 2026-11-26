@@ -38,7 +38,7 @@ def parse_line(line: str) -> Draw | None:
 
     candidate = line.split(" = ", 1)[-1] if " = " in line else line
     letters = normalize_letters(candidate)
-    if 9 <= len(letters) <= 11:
+    if 2 <= len(letters) <= 11:
         return Draw(original, DrawType.LETTERS, list(letters))
     return None
 

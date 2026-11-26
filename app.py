@@ -1127,8 +1127,8 @@ elif source == "🎲 Aléatoire":
 
     letters = c3.selectbox(
         "Nombre de lettres",
-        [9, 10],
-        index=1,
+        [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+        index=9,
     )
 
     required = st.text_input(
