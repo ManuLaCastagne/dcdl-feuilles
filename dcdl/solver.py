@@ -53,7 +53,7 @@ def _build_driver():
 
 def _draw_to_clax_line(draw: Draw) -> str:
     if draw.kind == DrawType.NUMBERS:
-        return f"{' '.join(draw.elements[:6])} / {draw.target}"
+        return f"{' '.join(draw.elements)} / {draw.target}"
     return "".join(draw.elements)
 
 
