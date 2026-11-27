@@ -124,6 +124,7 @@ def word_categories(root: Path):
         ("Prioritaires", PRIORITY_DIR),
         ("Socle fréquent", FREQUENT_DIR),
         ("Entrées", ENTRIES_DIR),
+        ("Mots dissimulés", HIDDEN_WORDS_DIR),
         ("Listes thématiques", THEMATIC_DIR),
         ("Anciennes listes", OLD_DIR),
     ]
