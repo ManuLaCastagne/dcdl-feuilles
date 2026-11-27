@@ -22,10 +22,10 @@ def _build_driver():
 
 dir_path = "data"
 listes_path = dir_path + "/listes/"
-listes_standards_path = dir_path + "/listes/Listes standards/"
+listes_standards_path = dir_path + "/listes/Prioritaires/"
 mots_dissimules_path = dir_path + "/listes/Mots dissimulés/"
 
-filepath_part = listes_standards_path + "L98.txt"
+filepath_part = listes_standards_path + "L99.txt"
 #tirages = open(filepath, "r").read()
 
 def get_json_from_dcdl_laxou(input_text):
