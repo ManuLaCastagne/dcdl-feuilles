@@ -1,3 +1,21 @@
+L99 =
+cloacale
+néphéline
+néphélion
+punchline
+reperdue
+anémiante
+hersage
+segmenté
+peignoir
+spongiaire
+périgordin
+analepse
+agnelées
+chaisière
+inculquée
+vouloirs
+assouvir
 pantenne
 palantin
 patelinant
@@ -16,9 +34,11 @@ verdunois
 gueuserie
 théocratie
 buriniste
+réalésage
 tracement
 pantelants
 lassitudes
+argiope
 bigarrure
 gabarrier
 irrigateur
@@ -39,3 +59,9 @@ défraîchi
 fraîchin
 hermitien
 trigéminé
+avunculat
+roquefort
+étatisant
+bananier
+tantôt
+lunatique

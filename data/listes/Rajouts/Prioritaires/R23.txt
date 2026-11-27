@@ -1,3 +1,6 @@
+laitance + n = cantalien
+baumier + b = bérimbau
+remonté + n = ornement
 sélène + y = élyséen
 boréliens (x) = nobéliser
 bonne + l = blenno
