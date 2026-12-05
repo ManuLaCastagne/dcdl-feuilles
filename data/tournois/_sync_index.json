@@ -11481,6 +11481,49 @@
       "type": "no_txt",
       "title": "Remise des maillots 2025",
       "year": 2025
+    },
+    "https://clubdcdl.over-blog.com/2026/11/creil-2026-live.html": {
+      "type": "tournament",
+      "title": "Creil 2026 : Olivier conclut en beauté.",
+      "year": 2026,
+      "file": "data/tournois/2026/creil-2026-live.txt",
+      "txt_links": [
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261127/ob_0fab29_duplicate-a-venir.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261130/ob_9410bc_huitiemes.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261130/ob_4a2ffe_quarts.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261130/ob_c40f24_demies.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261130/ob_ff41a8_finales.txt"
+      ]
+    },
+    "https://clubdcdl.over-blog.com/2026/11/lubersac-2.html": {
+      "type": "tournament",
+      "title": "Lubersac-2 : On prend les mêmes et on ne change rien",
+      "year": 2026,
+      "file": "data/tournois/2026/lubersac-2.txt",
+      "txt_links": [
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261130/ob_fc1e77_duplicate.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261130/ob_8d1680_huitiemes.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261130/ob_c5a0be_quarts.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261130/ob_191d7b_demies.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261130/ob_47d01f_finales.txt"
+      ]
+    },
+    "https://clubdcdl.over-blog.com/2026/11/lubersac-duplicate-2026.html": {
+      "type": "tournament",
+      "title": "Lubersac - duplicate 2026 : Un petit 6 qui fait le bonheur de Florian",
+      "year": 2026,
+      "file": "data/tournois/2026/lubersac-duplicate.txt",
+      "txt_links": [
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261128/ob_b344ff_serie-1.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261128/ob_214a12_serie-2.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261128/ob_3705be_serie-3.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261128/ob_d688b5_serie-4.txt"
+      ]
+    },
+    "https://clubdcdl.over-blog.com/2026/11/sylvie-prel-nous-a-quittes.html": {
+      "type": "no_txt",
+      "title": "Sylvie Prel nous a quittés",
+      "year": 2026
     }
   }
 }
