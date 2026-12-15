@@ -15686,6 +15686,51 @@
         "https://data.over-blog-kiwi.com/2/97/33/61/20261207/ob_e4335c_match-n-14.txt",
         "https://data.over-blog-kiwi.com/2/97/33/61/20261207/ob_19cad8_match-n-15.txt"
       ]
+    },
+    "https://clubdcdl.over-blog.com/2026/12/championnat-occitanie-2026.html": {
+      "type": "tournament",
+      "title": "Championnat Occitanie 2026 : 22 voilà Marvin",
+      "year": 2026,
+      "file": "data/tournois/2026/championnat-occitanie.txt",
+      "txt_links": [
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261208/ob_2c0364_match-n-1.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261208/ob_a2b495_match-n-2.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261208/ob_ce8c0a_match-n-3.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261208/ob_135c96_match-n-4.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261208/ob_2c5f65_match-n-5.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261208/ob_81db1d_match-n-6.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261208/ob_6a08a1_match-n-7.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261208/ob_a8adac_match-n-8.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261208/ob_7a9005_match-n-9.txt"
+      ]
+    },
+    "https://clubdcdl.over-blog.com/2026/12/le-fils-de-marie-jo-bolle-est-decedee.html": {
+      "type": "no_txt",
+      "title": "Le fils de Marie-Jo Bolle est décédée",
+      "year": 2026
+    },
+    "https://clubdcdl.over-blog.com/2026/12/masters-hdf-2026.html": {
+      "type": "tournament",
+      "title": "Masters HDF 2026 : Le quatrième pour Arnaud",
+      "year": 2026,
+      "file": "data/tournois/2026/masters-hdf.txt",
+      "txt_links": [
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_fa1611_match-n-1.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_503ad8_match-n-2.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_3f3e47_match-n-3.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_e0949d_match-n-4.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_86818d_match-n-5.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_fd0b54_match-n-6.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_db5d6e_match-n-7.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_21696c_match-n-8.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_5e9ccf_match-n-9.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_eff0d6_match-n-10.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_282192_match-n-11.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_f4b62e_match-n-12.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_a4986d_match-n-13.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_d8a378_match-n-14.txt",
+        "https://data.over-blog-kiwi.com/2/97/33/61/20261214/ob_b90f86_match-n-15.txt"
+      ]
     }
   }
 }
